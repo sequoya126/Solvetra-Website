@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solvetra — Skilled Construction & Carpentry</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-md" style="background:var(--walnut); border-bottom:2px solid var(--gold); padding:0 2.5rem; position:sticky; top:0; z-index:100; height:68px;">
+    <a href="index.html" class="navbar-brand" style="display:flex; align-items:center; gap:0.75rem;">
+      <!-- Logomark SVG -->
+      <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <line x1="4" y1="36" x2="20" y2="8" stroke="#d4a96a" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="36" y1="36" x2="20" y2="8" stroke="#d4a96a" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="10" y1="36" x2="20" y2="18" stroke="#f5f0e8" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="30" y1="36" x2="20" y2="18" stroke="#f5f0e8" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="4" y1="36" x2="36" y2="36" stroke="#4a7c4e" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <span style="font-family:'Playfair Display',serif; font-size:1.4rem; font-weight:600; color:var(--parchment); letter-spacing:0.12em;">SOLVETRA</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" style="border-color:rgba(245,240,232,0.3);">
+      <span class="navbar-toggler-icon" style="filter:invert(1);"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto" style="gap:0.5rem;">
+        <li class="nav-item"><a class="nav-link" href="#services" style="color:var(--parchment); font-size:0.8rem; letter-spacing:0.12em; text-transform:uppercase;">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#work" style="color:var(--parchment); font-size:0.8rem; letter-spacing:0.12em; text-transform:uppercase;">Our Work</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about" style="color:var(--parchment); font-size:0.8rem; letter-spacing:0.12em; text-transform:uppercase;">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="pages/contact.html" style="color:var(--gold); font-size:0.8rem; letter-spacing:0.12em; text-transform:uppercase; border:1px solid rgba(212,169,106,0.4); padding:0.4rem 1rem;">Get a Quote</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <svg class="hero-bg-lines" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+      <line x1="0" y1="600" x2="600" y2="0" stroke="#f5f0e8" stroke-width="1"/>
+      <line x1="200" y1="600" x2="800" y2="0" stroke="#f5f0e8" stroke-width="0.5"/>
+      <line x1="400" y1="600" x2="1000" y2="0" stroke="#f5f0e8" stroke-width="0.5"/>
+      <line x1="600" y1="600" x2="1200" y2="0" stroke="#f5f0e8" stroke-width="0.5"/>
+    </svg>
+    <div class="hero-inner">
+      <div>
+        <p class="hero-eyebrow">Ottawa's skilled trade</p>
+        <h1 class="hero-title">Built right.<br/><span>Built to last.</span></h1>
+        <p class="hero-subtitle">
+          Solvetra delivers quality renovation and carpentry work for residential clients in the Ottawa area. Small team. High standards. No shortcuts.
+        </p>
+        <div class="hero-actions">
+          <a href="pages/contact.html" class="btn-primary">Request a quote</a>
+          <a href="#work" class="btn-outline">See our work</a>
+        </div>
+      </div>
+      <div class="hero-mark">
+        <svg width="280" height="280" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="10" y1="105" x2="60" y2="20" stroke="#d4a96a" stroke-width="3" stroke-linecap="round"/>
+          <line x1="110" y1="105" x2="60" y2="20" stroke="#d4a96a" stroke-width="3" stroke-linecap="round"/>
+          <line x1="25" y1="105" x2="60" y2="45" stroke="#f5f0e8" stroke-width="2" stroke-linecap="round"/>
+          <line x1="95" y1="105" x2="60" y2="45" stroke="#f5f0e8" stroke-width="2" stroke-linecap="round"/>
+          <line x1="10" y1="105" x2="110" y2="105" stroke="#4a7c4e" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="60" cy="20" r="3" fill="#d4a96a"/>
+          <circle cx="60" cy="45" r="2" fill="#f5f0e8" opacity="0.6"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <div id="services" class="services-strip">
+    <div class="services-grid">
+
+      <div class="service-item">
+        <div class="service-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect x="4" y="16" width="24" height="12" rx="1" stroke="#d4a96a" stroke-width="1.5"/>
+            <path d="M2 16 L16 6 L30 16" stroke="#d4a96a" stroke-width="1.5" stroke-linecap="round"/>
+            <rect x="13" y="20" width="6" height="8" stroke="#f5f0e8" stroke-width="1" opacity="0.5"/>
+          </svg>
+        </div>
+        <h4>Renovations</h4>
+        <p>Interior and exterior residential renovation work, done properly.</p>
+      </div>
+
+      <div class="service-item">
+        <div class="service-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <rect x="6" y="8" width="20" height="16" rx="1" stroke="#d4a96a" stroke-width="1.5"/>
+            <line x1="6" y1="14" x2="26" y2="14" stroke="#d4a96a" stroke-width="1" opacity="0.6"/>
+            <line x1="16" y1="8" x2="16" y2="24" stroke="#d4a96a" stroke-width="1" opacity="0.6"/>
+            <rect x="3" y="24" width="26" height="3" rx="0.5" stroke="#4a7c4e" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h4>Carpentry</h4>
+        <p>Custom woodwork, cabinetry, trim, and finish carpentry.</p>
+      </div>
+
+      <div class="service-item">
+        <div class="service-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M8 26 L8 12 L16 6 L24 12 L24 26" stroke="#d4a96a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="13" y="18" width="6" height="8" stroke="#f5f0e8" stroke-width="1" opacity="0.5"/>
+            <line x1="4" y1="26" x2="28" y2="26" stroke="#4a7c4e" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h4>Framing</h4>
+        <p>Structural framing and rough carpentry for new builds and additions.</p>
+      </div>
+
+      <div class="service-item">
+        <div class="service-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="10" stroke="#d4a96a" stroke-width="1.5"/>
+            <path d="M16 8 L16 16 L22 16" stroke="#f5f0e8" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+            <circle cx="16" cy="16" r="2" fill="#d4a96a"/>
+          </svg>
+        </div>
+        <h4>Quotes</h4>
+        <p>Fast, honest estimates. No hidden costs, no surprises on invoice.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Work Gallery -->
+  <section id="work" class="section work-section">
+    <div class="section-inner">
+      <p class="section-label">Portfolio</p>
+      <h2 class="section-title">Our work</h2>
+      <div class="section-divider"></div>
+
+      <div class="work-grid">
+        <div class="work-card">
+          <div class="work-card-img">Photo placeholder</div>
+          <div class="work-card-body">
+            <p class="work-card-label">Carpentry</p>
+            <h3 class="work-card-title">Project title here</h3>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-card-img">Photo placeholder</div>
+          <div class="work-card-body">
+            <p class="work-card-label">Renovation</p>
+            <h3 class="work-card-title">Project title here</h3>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-card-img">Photo placeholder</div>
+          <div class="work-card-body">
+            <p class="work-card-label">Framing</p>
+            <h3 class="work-card-title">Project title here</h3>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-card-img">Photo placeholder</div>
+          <div class="work-card-body">
+            <p class="work-card-label">Carpentry</p>
+            <h3 class="work-card-title">Project title here</h3>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-card-img">Photo placeholder</div>
+          <div class="work-card-body">
+            <p class="work-card-label">Renovation</p>
+            <h3 class="work-card-title">Project title here</h3>
+          </div>
+        </div>
+        <div class="work-card">
+          <div class="work-card-img">Photo placeholder</div>
+          <div class="work-card-body">
+            <p class="work-card-label">Finish Work</p>
+            <h3 class="work-card-title">Project title here</h3>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section about-section">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="section-label">Who we are</p>
+          <h2 class="section-title">Trade work done right</h2>
+          <div class="section-divider"></div>
+          <p>
+            Solvetra is a small renovation and carpentry company based in Ottawa. We work on residential projects — kitchens, bathrooms, additions, custom millwork — and we take pride in the quality of what we leave behind.
+          </p>
+          <p>
+            We are not a large anonymous contractor. Every project gets personal attention, honest communication, and work that holds up over time. Add your personal story here — how long you've been doing this, what drives you, what sets Solvetra apart.
+          </p>
+          <a href="pages/contact.html" class="btn-primary" style="margin-top:1rem; display:inline-block;">Work with us</a>
+        </div>
+        <div>
+          <div class="about-stat-grid">
+            <div class="about-stat">
+              <p class="about-stat-number">—</p>
+              <p class="about-stat-label">Years of experience</p>
+            </div>
+            <div class="about-stat">
+              <p class="about-stat-number">—</p>
+              <p class="about-stat-label">Projects completed</p>
+            </div>
+            <div class="about-stat">
+              <p class="about-stat-number">—</p>
+              <p class="about-stat-label">Satisfied clients</p>
+            </div>
+            <div class="about-stat">
+              <p class="about-stat-number">Ottawa</p>
+              <p class="about-stat-label">Service area</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <p class="section-label" style="justify-content:center; margin-bottom:1rem;">Ready to start?</p>
+    <h2>Let's talk about your project</h2>
+    <p>Tell us what you need. We'll come out, take a look, and give you a straight answer on what it'll take.</p>
+    <a href="pages/contact.html" class="btn-primary">Request a free quote</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div style="display:flex; align-items:center; gap:0.75rem;">
+      <svg width="20" height="20" viewBox="0 0 40 40" fill="none">
+        <line x1="4" y1="36" x2="20" y2="8" stroke="#d4a96a" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="36" y1="36" x2="20" y2="8" stroke="#d4a96a" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="10" y1="36" x2="20" y2="18" stroke="#f5f0e8" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="30" y1="36" x2="20" y2="18" stroke="#f5f0e8" stroke-width="1.5" stroke-linecap="round"/>
+        <line x1="4" y1="36" x2="36" y2="36" stroke="#4a7c4e" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <p>© 2026 <span>Solvetra</span> — Ottawa, ON</p>
+    </div>
+    <p>Built by <span>Sequoya Maclean-Courville</span></p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
